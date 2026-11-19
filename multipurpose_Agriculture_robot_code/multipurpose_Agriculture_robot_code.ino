@@ -2,7 +2,7 @@
 //and change the template ID but keep the hotspot Name and password similiar to get control of the robot using only one mobile device
 #define BLYNK_TEMPLATE_ID "TMPL6EubpCd2Y"
 #define BLYNK_TEMPLATE_NAME "Agriculture Robot"
-#define BLYNK_AUTH_TOKEN "2032z4pf_omyF-t7LI1CoirhutHcA09t"
+#define BLYNK_AUTH_TOKEN "YOUR_AUTH_TOKEN"
 #include <Blynk.h>
 #define BLYNK_PRINT Serial
 #include <WiFi.h>
@@ -11,11 +11,11 @@
 
 // You should get Auth Token in the Blynk App.
 // Go to the Project Settings (nut icon).
-char auth[] ="pBJJSYGbH_XL72-3XfXU9Z7NTHCbz1xI";
+char auth[] ="YOUR_AUTH_TOKEN";
 // Your WiFi credential s.
 // Set password to &quot;&quot; for open networks.
-char ssid[] ="AGRICULTURE";
-char pass[] = "ROBOT123";
+char ssid[] ="YOUR_WIFI_SSID";
+char pass[] = "YOUR_WIFI_PASSWORD";
 
 
 #define relay1 D4 //IN3 driver 1
