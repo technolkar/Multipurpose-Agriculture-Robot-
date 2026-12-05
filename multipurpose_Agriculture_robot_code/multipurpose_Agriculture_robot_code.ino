@@ -1,3 +1,25 @@
+// =====================================================================
+// Multipurpose Solar Agriculture Robot (NodeMCU ESP8266 + Blynk)
+// ---------------------------------------------------------------------
+// Board:    NodeMCU ESP8266 - the robot uses 3 NodeMCUs running this same
+//           sketch; on each one change the virtual pins and template ID,
+//           but keep the same hotspot name/password so one phone controls all
+// Outputs:  8 control lines to the motor-driver inputs (HIGH = on)
+//   relay1 D4 (IN3)   relay2 D3 (IN4)   relay3 D6 (IN1)   relay4 D7 (IN2)
+//   relay5 D0 (IN3)   relay6 D1 (IN4)   relay7 D2 (IN1)   relay8 D5 (IN2)
+// Serial:   9600 baud
+//
+// Blynk virtual pins (hold-to-run buttons):
+//   V0 - V7  -> relay1 - relay8 (button pressed = output HIGH,
+//               released = LOW)
+//
+// Before uploading: set your own BLYNK_TEMPLATE_ID / NAME,
+// YOUR_AUTH_TOKEN (used twice below), YOUR_WIFI_SSID and
+// YOUR_WIFI_PASSWORD.
+//
+// Author: Technolokar (Ajay Arjun Mannolkar)
+// =====================================================================
+
 //The Code is used same for all the 3 Node MCU in the robot but you need to change the Virtual pin Numbers 
 //and change the template ID but keep the hotspot Name and password similiar to get control of the robot using only one mobile device
 #define BLYNK_TEMPLATE_ID "TMPL6EubpCd2Y"
